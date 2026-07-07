@@ -1,1 +1,1 @@
-print('s')
+# hierarchical super() function
